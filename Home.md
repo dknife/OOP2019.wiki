@@ -1,1 +1,70 @@
-Welcome to the OOP2019 wiki!
+<h2><a href="https://github.com/dknife/dknife.github.io/wiki">강영민 홈페이지로 돌아가기</a></h2>
+
+### 2019-1학기 동명대학교 게임공학과
+
+### 객체지향 프로그래밍 (Java) 수업
+
+[[성적확인|2019_oop_scores]]
+
+--------------------------------
+
+#### 강의 교재
+
+명품 자바 에센셜 - 황기태 - 생능출판사
+
+#### 공지
+
+------------------
+
+#### 숙제 1
+이클립스를 설치하고 동작시켜 본다.
+
+-------------------
+
+#### 강의 노트 
+
+[강의 1 - 자바 소개와 Eclipse 설치](https://github.com/dknife/TUGameOOP2018/raw/master/LectureNotes/1장.pdf)
+
+[강의 2 - 자바 기본 프로그래밍](https://github.com/dknife/TUGameOOP2018/raw/master/LectureNotes/2장.pdf)
+
+--------------------
+
+#### 실습
+
+실습 1 자바 기초
+
+#### 실습 1 - JDK 사용
+
+[[실습1-1 간단한 자바 코드|Ex01_OOP2018_Basics]]
+
+
+작업할 폴더 $myFolder를 정한다. 그곳으로 이동하여 HelloJava.java 코드를 작성한다.
+```
+$myFolder> dir
+HelloJava.java
+$myFolder> javac HelloJava.java
+$myFolder> dir
+HelloJava.class
+HelloJava.java
+$myFolder> java HelloJava
+Program Says Hello Java
+$myFolder> javap -c HelloJava > HelloJava.bc
+$myFolder> type HelloJava.bc
+Compiled from "HelloJava.java"
+public class HelloJava {
+  public HelloJava();
+    Code:
+       0: aload_0
+       1: invokespecial #1                  // Method java/lang/Object."<init>":()V
+       4: return
+
+  public static void main(java.lang.String[]);
+    Code:
+       0: getstatic     #2                  // Field java/lang/System.out:Ljava/io/PrintStream;
+       3: ldc           #3                  // String Hello World
+       5: invokevirtual #4                  // Method java/io/PrintStream.println:(Ljava/lang/String;)V
+       8: return
+}
+```
+
+
