@@ -23,9 +23,9 @@
 
 #### 강의 노트 
 
-[강의 1 - 자바 소개와 Eclipse 설치](https://github.com/dknife/TUGameOOP2018/raw/master/LectureNotes/1장.pdf)
+[강의 1 - 자바 소개와 Eclipse 설치](https://github.com/dknife/OOP2019/raw/master/LectureNotes/1장.pdf)
 
-[강의 2 - 자바 기본 프로그래밍](https://github.com/dknife/TUGameOOP2018/raw/master/LectureNotes/2장.pdf)
+[강의 2 - 자바 기본 프로그래밍](https://github.com/dknife/OOP2019/raw/master/LectureNotes/2장.pdf)
 
 --------------------
 
