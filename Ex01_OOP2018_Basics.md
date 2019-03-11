@@ -1,4 +1,4 @@
-[[객체지향 프로그래밍 홈|https://github.com/dknife/OOP2019/wiki]]
+[[객체지향 프로그래밍 홈으로|https://github.com/dknife/OOP2019/wiki]]
 
 ``` java
 
