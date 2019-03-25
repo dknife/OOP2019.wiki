@@ -38,6 +38,9 @@
 [강의 4 - 클래스와 객체](https://github.com/dknife/OOP2019/raw/master/LectureNotes/4장.pdf)
 
 --------------------
+#### 안내
+
+[SW 영어 프로그램 - SW중심대학사업단](https://github.com/dknife/OOP2019/blob/master/SWEngInfo.jpg)
 
 #### 실습
 
