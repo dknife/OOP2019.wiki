@@ -33,7 +33,9 @@
 
 [강의 2 - 자바 기본 프로그래밍](https://github.com/dknife/OOP2019/raw/master/LectureNotes/2장.pdf)
 
-[강의 3 - ](https://github.com/dknife/OOP2019/blob/master/LectureNotes/3%EC%9E%A5.pdf)
+[강의 3 - 반복문과 예외처리](https://github.com/dknife/OOP2019/raw/master/LectureNotes/3장.pdf)
+
+[강의 4 - ](https://github.com/dknife/OOP2019/raw/master/LectureNotes/4장.pdf)
 
 --------------------
 
