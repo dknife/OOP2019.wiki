@@ -17,11 +17,19 @@ public class Match {
 		System.out.println(strokes[0][0]+","+strokes[0][1]+","+strokes[0][2]);
 		System.out.println(strokes[1][0]+","+strokes[1][1]+","+strokes[1][2]);
 		
-		int initialStrokes[][] = new int[5][]; // 5 steps
+		int match[][] = new int[5][]; // 5 steps
 		int nElements = 6;
-		for(int[] arr: initialStrokes) {
-			arr = new int[nElements];
+		for(int i=0;i<match.length;i++) {
+			match[i] = new int[nElements];
 			nElements--;
+		}
+		for(int i=0;i<2;i++) { // 2인 
+			for(int j=0; j<3; j++) { // 3글자
+				match[0][j*2+i] = strokes[i][j];
+			}
+		}
+		for(int e : match[0]) {
+			System.out.print(e);
 		}
 	}
 
