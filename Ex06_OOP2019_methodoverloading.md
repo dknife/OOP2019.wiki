@@ -50,3 +50,15 @@ public class TestClass {
 	}
 }
 ```
+
+```
+ready for method overloading
+int-int
+3
+int-int-int
+6
+double-double-double
+6.6
+float-float-double
+6.6000001430511475
+```
