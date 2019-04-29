@@ -46,6 +46,8 @@
 
 [강의 4 - 클래스와 객체](https://github.com/dknife/OOP2019/raw/master/LectureNotes/4장.pdf)
 
+[강의 5 - 상속](https://github.com/dknife/OOP2019/raw/master/LectureNotes/5장.pdf)
+
 --------------------
 #### 안내
 
