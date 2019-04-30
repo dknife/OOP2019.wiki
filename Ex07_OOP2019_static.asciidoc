@@ -25,3 +25,20 @@ public class StaticEx {
 	}
 }
 ```
+
+### 개선된 StaticEx.java
+``` java
+public class StaticEx {
+	
+	public static void main(String[] argv) {
+		
+		StaticSample v1 = new StaticSample();
+		StaticSample v2 = new StaticSample();
+		v1.n = 5; StaticSample.StaticVar = 1;
+		v2.n = 50; StaticSample.StaticVar = 2;
+		v1.printInfo();
+		v2.printInfo();
+		System.out.println("static = " + StaticSample.StaticVar);
+	}
+}
+```
