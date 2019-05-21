@@ -50,6 +50,8 @@
 
 [강의 6 - Swing](https://github.com/dknife/OOP2019/raw/master/LectureNotes/9장.pdf)
 
+[강의 7 - 이벤트 핸들러](https://github.com/dknife/OOP2019/raw/master/LectureNotes/10%EC%9E%A5.pdf)
+
 --------------------
 #### 안내
 
