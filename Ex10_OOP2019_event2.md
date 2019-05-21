@@ -14,11 +14,15 @@ public class EventHandling extends JFrame {
 		
 		Container c = this.getContentPane();
 		c.setLayout(new BorderLayout(10, 5));
-		c.add(new Button("동"), BorderLayout.EAST);
-		c.add(new Button("서"), BorderLayout.WEST);
-		c.add(new Button("남"), BorderLayout.SOUTH);
-		c.add(new Button("북"), BorderLayout.NORTH);
-		c.add(new Button("강영민"), BorderLayout.CENTER);
+		c.add(new JButton("동"), BorderLayout.EAST);
+		c.add(new JButton("서"), BorderLayout.WEST);
+		c.add(new JButton("남"), BorderLayout.SOUTH);
+		c.add(new JButton("북"), BorderLayout.NORTH);
+		JButton actionButton = new JButton("강영민");
+		c.add(actionButton, BorderLayout.CENTER);
+		
+		MyActionListener aList = new MyActionListener();
+		actionButton.addActionListener(aList);
 		
 		setVisible(true);
 		
@@ -29,7 +33,6 @@ public class EventHandling extends JFrame {
 	}
 
 }
-
 ```
 
 
