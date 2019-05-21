@@ -2,7 +2,7 @@
 
 ``` java
 public class EventHandling extends JFrame {
-	public Susi() {
+	public EventHandling () {
 		this.setSize(400,400);
 		this.setTitle("buttons");
 		this.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
