@@ -52,7 +52,8 @@
 
 [강의 7 - 이벤트 핸들러](https://github.com/dknife/OOP2019/raw/master/LectureNotes/10%EC%9E%A5.pdf)
 
-[강의 7 - 이벤트 핸들러](https://github.com/dknife/OOP2019/raw/master/LectureNotes/11%EC%9E%A5.pdf)
+[강의 8 - 스윙 컴포넌트 활용](https://github.com/dknife/OOP2019/raw/master/LectureNotes/11%EC%9E%A5.pdf)
+
 --------------------
 #### 안내
 
