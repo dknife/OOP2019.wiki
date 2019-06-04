@@ -67,6 +67,8 @@
 
 [[실습 12-01 체크박스 연습|Ex12_OOP2019_checkbox1]]
 
+[[실습 12-02 체크박스 itemListener 연결|Ex12_OOP2019_checkbox2]]
+
 #### 실습 11 - 다양한 스윙 컴포넌트 다루기
 
 [[실습 11-01 버튼 속성 바꾸기|Ex11_OOP2019_buttonProperties]]
