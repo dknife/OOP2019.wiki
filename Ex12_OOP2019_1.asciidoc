@@ -4,10 +4,9 @@ import java.awt.event.*;
 import javax.swing.*;
 import javax.swing.event.*;
 
-import java.util.Timer;
-import java.util.TimerTask;
 
-public class GameMain extends JFrame {
+
+public class GameTest extends JFrame {
 	final int W = 1024;
 	final int H = 768;
 	final int paddleW = 100;
@@ -21,10 +20,10 @@ public class GameMain extends JFrame {
 	double ballvy = -200.0;
 	
 	JButton paddle = new JButton();
-	ImageIcon ballImg = new ImageIcon("./images/ball16.png");
+	ImageIcon ballImg = new ImageIcon("./images/ball16.jpg");
 	JLabel ball = new JLabel(ballImg);
 	
-	GameMain() {
+	GameTest() {
 		setSize(W, H);
 		setTitle("Game");
 		setLocation(100, 100);
@@ -40,62 +39,20 @@ public class GameMain extends JFrame {
 		
 		c.add(paddle);
 		c.add(ball);
-		c.addMouseMotionListener(new MyMotionListener());
 		
 		setVisible(true);		
 		setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);	
 		
-		Timer mTimer = new Timer();
-		TimerTask m_task = new TimerTask() {
-			public void run() {
-				ballx += ballvx*0.01;
-				bally += ballvy*0.01;
-				ball.setLocation((int)ballx, (int)bally);
-				
-				if (ballx > W-ballSize.x || ballx < 0) {
-					ballvx = -ballvx;
-				}
-				if (bally > H || bally < 0) {
-					ballvy = -ballvy;
-				}				
-			}
-		};
-		mTimer.schedule(m_task, 10,10);
+
 	}
 	
 	public static void main(String []argv) {
-		new GameMain();
+		new GameTest();
 
 	}
 	
 	
-	class MyMotionListener extends MouseInputAdapter {
 
-		public void mousePressed(MouseEvent e) {
-	        int x = e.getX();
-	        int y = e.getY();
-
-	        System.out.println("loc:"+x+","+y);
-	        repaint();
-	    }
-
-	    public void mouseDragged(MouseEvent e) {
-	        updateSize(e);
-	    }
-
-	    public void mouseReleased(MouseEvent e) {
-	        updateSize(e);
-	    }
-
-	    void updateSize(MouseEvent e) {
-	        int x = e.getX();
-	        int y = e.getY();
-	        paddlePos.x = x;
-	        
-	        paddle.setLocation(paddlePos);
-	    }
-	}
 
 }
-
 ```
